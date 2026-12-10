@@ -1,0 +1,35 @@
+  body {
+  background: #0b1020;
+  color: white;
+  font-family: Tahoma, sans-serif;
+}
+
+body[data-theme="1"] { background: #10190f; }
+body[data-theme="2"] { background: #1c1020; }
+body[data-theme="3"] { background: #f4f6fb; color: black; }
+
+section {
+  background: #141b34;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+body {
+  background-color: #0b1020;
+  color: #e8ecff;
+  font-family: Tahoma, sans-serif;
+}
+
+body.alt-bg {
+  background-color: #1e293b;
+  color: #ffffff;
+}
